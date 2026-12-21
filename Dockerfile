@@ -18,7 +18,7 @@ RUN set -eux; \
     rm -rf /var/lib/apt/lists/*; \
     docker-php-ext-install pdo_mysql fileinfo gd zip; \
     mv "$PHP_INI_DIR/php.ini-production" "$PHP_INI_DIR/php.ini"; \
-    pecl install apcu; \
+    pecl install apcu-5.2.0; \
     docker-php-ext-enable apcu; \
     install -d -o www-data -g www-data -m 2775 \
         /var/www/cache \
