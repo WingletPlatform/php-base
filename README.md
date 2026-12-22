@@ -4,7 +4,7 @@ Winglet.PHP Base is a Docker image that provides the Apache and PHP runtime used
 
 ## Image
 
-The published image is [`akikettu/wingletbase`](https://hub.docker.com/r/akikettu/wingletbase). The Dockerfile currently builds from `php:8.5.13-apache-bookworm`; this describes the checked-in configuration and may change in later revisions.
+The published image is [`akikettu/wingletbase`](https://hub.docker.com/r/akikettu/wingletbase). The Dockerfile currently builds from `php:8.5.14-apache-bookworm`; this describes the checked-in configuration and may change in later revisions.
 
 Release tags use the form `vMAJOR.MINOR.PATCH` with an optional prerelease suffix. For example, `v0.4.0-RC2` illustrates the format only; check Docker Hub for tags that are actually available.
 
